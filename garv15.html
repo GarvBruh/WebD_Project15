@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>BlueWave Salon</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e7f2ff;
+            margin: 0;
+        }
+        header {
+            background-color: #1b4b82;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        main {
+            padding: 15px;
+        }
+        section {
+            background-color: white;
+            border: 1px solid #c4d7f2;
+            padding: 10px 15px;
+            margin-bottom: 12px;
+        }
+        h2 {
+            margin-top: 0;
+            color: #1b4b82;
+        }
+        ul {
+            padding-left: 18px;
+        }
+        label {
+            display: block;
+            margin-top: 6px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 5px;
+            margin-top: 3px;
+            box-sizing: border-box;
+        }
+        input[type="submit"] {
+            width: auto;
+            margin-top: 8px;
+            background-color: #1b4b82;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>BlueWave Salon</h1>
+    <p>Simple salon for hair, skin and grooming</p>
+</header>
+
+<main>
+
+    <section>
+        <h2>Our Services</h2>
+        <ul>
+            <li><b>Haircut & Styling</b> – Basic cuts, trims and simple styling.</li>
+            <li><b>Facial & Cleanup</b> – Basic facial, cleanup and skin care.</li>
+            <li><b>Manicure & Pedicure</b> – Hand and foot care with basic polish.</li>
+            <li><b>Groom Package</b> – Haircut + shave / beard trim + face cleanup.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Online Booking</h2>
+        <p>Fill this form to request an appointment.</p>
+
+        <form>
+            <label>Name:</label>
+            <input type="text">
+
+            <label>Phone:</label>
+            <input type="text">
+
+            <label>Select Service:</label>
+            <select>
+                <option>Haircut & Styling</option>
+                <option>Facial & Cleanup</option>
+                <option>Manicure & Pedicure</option>
+                <option>Groom Package</option>
+            </select>
+
+            <label>Preferred Date:</label>
+            <input type="date">
+
+            <label>Preferred Time:</label>
+            <input type="time">
+
+            <textarea rows="3" placeholder="Any note for stylist (optional)"></textarea>
+
+            <input type="submit" value="Book Appointment">
+        </form>
+    </section>
+
+    <section>
+        <h2>Before & After Gallery</h2>
+        <ul>
+            <li>Before: Long uneven hair | After: Clean short cut with simple styling.</li>
+            <li>Before: Dull skin | After: Fresh look after basic facial.</li>
+            <li>Before: Rough hands | After: Neat look after manicure.</li>
+        </ul>
+        <p><i>(Media to be added)</i></p>
+    </section>
+
+</main>
+
+</body>
+</html>
